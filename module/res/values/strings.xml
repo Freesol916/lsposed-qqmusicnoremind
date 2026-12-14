@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_name">QQ音乐弹窗拦截</string>
+    <string name="module_desc">拦掉 QQ音乐移动数据下的「流量提醒」弹窗（LibXposed API 102，作用域 com.tencent.qqmusic）</string>
+</resources>
